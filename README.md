@@ -39,6 +39,7 @@
 <!-- OSS:START -->
 | PR | Change | Status |
 |----|--------|--------|
+| [zephyr#128268](https://github.com/zephyrproject-rtos/zephyr/pull/128268) | drivers: flash: stm32u3: enable readout protection | ![](https://img.shields.io/github/issues/detail/state/zephyrproject-rtos/zephyr/128268?label=) |
 | [zephyr#121982](https://github.com/zephyrproject-rtos/zephyr/pull/121982) | drivers: i2c: stm32: v1: return -ETIMEDOUT on transfer timeout | ![](https://img.shields.io/github/issues/detail/state/zephyrproject-rtos/zephyr/121982?label=) |
 | [zephyr#115565](https://github.com/zephyrproject-rtos/zephyr/pull/115565) | drivers: clock_control: stm32f4: opt-in flash latency from actual VDD | ![](https://img.shields.io/github/issues/detail/state/zephyrproject-rtos/zephyr/115565?label=) |
 | [zephyr#106888](https://github.com/zephyrproject-rtos/zephyr/pull/106888) | drivers: i2c: stm32_v1: fix ITBUFEN not cleared after I2C error | ![](https://img.shields.io/github/issues/detail/state/zephyrproject-rtos/zephyr/106888?label=) |
