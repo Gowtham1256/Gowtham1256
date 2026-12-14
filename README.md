@@ -39,6 +39,7 @@
 <!-- OSS:START -->
 | PR | Change | Status |
 |----|--------|--------|
+| [zephyr#129426](https://github.com/zephyrproject-rtos/zephyr/pull/129426) | libc: newlib: allow _sbrk() to grow the heap to its end | ![](https://img.shields.io/github/issues/detail/state/zephyrproject-rtos/zephyr/129426?label=) |
 | [zephyr#128268](https://github.com/zephyrproject-rtos/zephyr/pull/128268) | drivers: flash: stm32u3: enable readout protection | ![](https://img.shields.io/github/issues/detail/state/zephyrproject-rtos/zephyr/128268?label=) |
 | [zephyr#121982](https://github.com/zephyrproject-rtos/zephyr/pull/121982) | drivers: i2c: stm32: v1: return -ETIMEDOUT on transfer timeout | ![](https://img.shields.io/github/issues/detail/state/zephyrproject-rtos/zephyr/121982?label=) |
 | [zephyr#115565](https://github.com/zephyrproject-rtos/zephyr/pull/115565) | drivers: clock_control: stm32f4: opt-in flash latency from actual VDD | ![](https://img.shields.io/github/issues/detail/state/zephyrproject-rtos/zephyr/115565?label=) |
